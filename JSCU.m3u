@@ -87,6 +87,7 @@ http://122.96.52.98:8006/JS_CUCC/G_CCTV-16-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nn
 http://112.86.202.37:8112/JSBC_iptv/C10000041@JSBC
 #EXTINF:-1 tvg-id="CCTV17" tvg-name="CCTV17" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/CCTV17.png" group-title="央视",CCTV17
 http://122.96.52.98:8006/JS_CUCC/G_CCTV-17-HQ.m3u8?Authinfo=%2BLV5NjPbEZEr5hC6nnbtEvZuARt3SsS1lp07gslq8B54LedphZzylPEmlN2UDQol&p=GITV&area=JS_CUCC
+
 #EXTINF:-1 tvg-id="三沙卫视" tvg-name="三沙卫视" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/三沙卫视.png" group-title="卫视",三沙卫视
 http://112.86.202.37:8112/JSBC_iptv/C10000410@JSBC
 #EXTINF:-1 tvg-id="东南卫视" tvg-name="东南卫视" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/东南卫视.png" group-title="卫视",东南卫视
@@ -365,6 +366,8 @@ http://157.0.143.37:8112/JSBC_iptv/C10000198@JSBC
 http://157.0.143.37:8112/JSBC_iptv/C10000200@JSBC
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="卫视",云南卫视
 http://157.0.143.37:8112/JSBC_iptv/C10000202@JSBC
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="卫视",江苏卫视
+http://157.0.143.37:8112/JSBC_iptv/C10000015@JSBC
 #EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏城市.png" group-title="江苏",江苏城市
 http://157.0.143.37:8112/JSBC_iptv/C10000224@JSBC
 #EXTINF:-1 tvg-id="江苏公共新闻" tvg-name="江苏公共新闻" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏公共新闻.png" group-title="江苏",江苏公共新闻
@@ -476,6 +479,8 @@ http://122.97.211.133:8112/JSBC_iptv/C10000198@JSBC
 http://122.97.211.133:8112/JSBC_iptv/C10000200@JSBC
 #EXTINF:-1 tvg-id="云南卫视" tvg-name="云南卫视" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/云南卫视.png" group-title="卫视",云南卫视
 http://122.97.211.133:8112/JSBC_iptv/C10000202@JSBC
+#EXTINF:-1 tvg-id="江苏卫视" tvg-name="江苏卫视" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏卫视.png" group-title="卫视",江苏卫视
+http://122.97.211.133:8112/JSBC_iptv/C10000015@JSBC
 #EXTINF:-1 tvg-id="江苏城市" tvg-name="江苏城市" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏城市.png" group-title="江苏",江苏城市
 http://122.97.211.133:8112/JSBC_iptv/C10000224@JSBC
 #EXTINF:-1 tvg-id="江苏公共新闻" tvg-name="江苏公共新闻" tvg-logo="https://v6.gh-proxy.org/https://raw.githubusercontent.com/CCSH/IPTV/refs/heads/main/logo/江苏公共新闻.png" group-title="江苏",江苏公共新闻
